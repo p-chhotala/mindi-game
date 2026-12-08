@@ -1,0 +1,6 @@
+{
+  "name": "Mindi Club",
+  "description": "Play the classic 4-player Indian card game Mindi (Dehla Pakad) online with friends or against tactical computer bots in Hide and Katte modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
